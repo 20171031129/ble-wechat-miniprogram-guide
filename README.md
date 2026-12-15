@@ -10,6 +10,8 @@
 > 使用方式：**在微信中搜索后直接打开**<br>
 > 推荐环境：**手机微信 + 真实 BLE 设备**
 
+<img width="430" height="430" alt="gh_6d3440e6d46b_430" src="https://github.com/user-attachments/assets/8e63ad32-09e2-4ae2-9336-0d8655239ad4" />
+
 ## 你是否需要它？
 
 如果你遇到下面任意一种情况，这个小程序就可能适合你：
